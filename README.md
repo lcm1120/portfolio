@@ -14,7 +14,7 @@
     * 극값 과소예측률 0.78–0.86에서 0.53–0.58로 개선. (기준값 0.5)
     * 기술스택: PyTorch, Transformer, ConvLSTM, Python
 * [`[에너지/DL] 마이크로그리드 풍력 발전량 예측 시스템`](projects/wind-power/README.md)
-    * 산학 협업, 3인 팀에서 AI 모델 학습·추론·평가 전담.
+    * 산학 협업, 4인 팀에서 AI 모델 학습·추론·평가 전담.
     * 예보 풍속 오차 37% 감소, 육상풍력 발전량 평균 오차율 10.76%.
     * 기술스택: PyTorch, PatchTST, GRU, Optuna, Python
 * [`[도시환경/시뮬레이션] 옥상녹화 유형별 미기후 완화 성능 비교`](projects/green-roof/README.md)
