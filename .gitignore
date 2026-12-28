@@ -3,3 +3,6 @@ papers/
 .ipynb_checkpoints/
 # 산학 과제 보고서 원본 (외부 공개 금지)
 sk_project/
+# 이력서 (개인정보)
+이력서*
+*.docx
