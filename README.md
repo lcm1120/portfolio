@@ -28,7 +28,7 @@
 
 ## 📄 논문
 * Lim, C. *SCAL: A Station-Calibrated Asymmetric Loss for Extreme-Aware Spatiotemporal Wind Forecasting.* 세종대학교 석사학위논문 (2027.02 졸업 예정)
-* Lim, C., Choi, W., Cho, C., & Chen, Y. *Comparative Assessment of Microclimate Mitigation by Different Green-Roof Types Using ENVI-met Simulations: The Importance of Leaf Area Density.* City and Environment Interactions (수정 원고)
+* Lim, C., Choi, W., Cho, C., & Chen, Y. *Comparative Assessment of Microclimate Mitigation by Different Green-Roof Types Using ENVI-met Simulations: The Importance of Leaf Area Density.* City and Environment Interactions (수정본 제출, 심사 중)
 
 ## 🎓 학력 및 자격
 * 세종대학교 대학원 인공지능데이터사이언스학과 석사과정 (2025.03 ~ 2027.02 졸업 예정)
