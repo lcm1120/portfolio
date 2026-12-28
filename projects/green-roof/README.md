@@ -23,7 +23,7 @@
     * 연구 설계 및 방법론 수립
     * 데이터 구축 및 분석
     * 논문 초고 작성
-* __논문__: *Comparative Assessment of Microclimate Mitigation by Different Green-Roof Types Using ENVI-met Simulations: The Importance of Leaf Area Density* (City and Environment Interactions, 수정 원고)
+* __논문__: *Comparative Assessment of Microclimate Mitigation by Different Green-Roof Types Using ENVI-met Simulations: The Importance of Leaf Area Density* (City and Environment Interactions, 수정본 제출, 심사 중)
 * __기술스택__: ENVI-met, Python
 <br>
 
