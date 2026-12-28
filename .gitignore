@@ -1,0 +1,5 @@
+# 심사·졸업 전 논문 원문은 공개 여부를 정할 때까지 올리지 않음
+papers/
+.ipynb_checkpoints/
+# 산학 과제 보고서 원본 (외부 공개 금지)
+sk_project/
