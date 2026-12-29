@@ -26,7 +26,7 @@
     * 데이터 수집 및 피처 설계
     * 모델 구현 및 튜닝
     * 기존 모델과의 비교 평가
-* __기술스택__: TensorFlow, GRU, Keras Tuner, Scikit-learn, Python
+* __기술스택__: Python, TensorFlow, Keras Tuner, Scikit-learn, Pandas, NumPy, Deep Learning, Machine Learning
 <br>
 
 

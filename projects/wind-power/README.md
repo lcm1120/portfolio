@@ -30,7 +30,7 @@
     * 추론, 재학습, 성능평가 코드 작성
     * 모델 개발 저장소 전체 커밋 87건 중 67건 작성
     * 기상예보 모델(WRF) 구동과 원시 데이터 정제는 팀원이 담당
-* __기술스택__: PyTorch, PatchTST, GRU, Scikit-learn, Optuna, Python
+* __기술스택__: Python, PyTorch, Scikit-learn, Optuna, Pandas, NumPy, Deep Learning, Machine Learning
 * 협업 과제이므로 발주기관, 발전단지 정보, 코드, 원본 데이터는 생략했다.
 <br>
 
