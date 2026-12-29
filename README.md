@@ -12,11 +12,11 @@
 * [`[연구/DL] 관측소별 극한 풍속 과소예측을 보정하는 손실함수 설계`](projects/extreme-wind/README.md)
     * 기상청 18개 관측소의 향후 24시간 풍속 예측. (석사 연구, 단독 수행)
     * 극값 과소예측률 0.78–0.86에서 0.53–0.58로 개선. (기준값 0.5)
-    * 기술스택: PyTorch, Transformer, ConvLSTM, Python
+    * 기술스택: Python, PyTorch, Pandas, NumPy, Deep Learning
 * [`[에너지/DL] 마이크로그리드 풍력 발전량 예측 시스템`](projects/wind-power/README.md)
     * 산학 협업, 4인 팀에서 AI 모델 학습·추론·평가 전담.
     * 예보 풍속 오차 37% 감소, 육상풍력 발전량 평균 오차율 10.76%.
-    * 기술스택: PyTorch, PatchTST, GRU, Optuna, Python
+    * 기술스택: Python, PyTorch, Scikit-learn, Pandas, NumPy, Deep Learning, Machine Learning
 * [`[도시환경/시뮬레이션] 옥상녹화 유형별 미기후 완화 성능 비교`](projects/green-roof/README.md)
     * 서울 광진구 도시 영역을 단순화해 옥상 조건 4종 시뮬레이션. (제1저자)
     * 가장 낮은 식생의 기온 감소가 가장 컸고(0.25 °C), 높은 엽면적밀도와 관련됨을 제시.
@@ -24,7 +24,7 @@
 * [`[재난/DL] 한강 홍수 위험 수위 예측`](projects/han-river/README.md)
     * 전체의 1% 내외인 홍수 위험 수위를 예측. (캡스톤디자인 장려상)
     * 광진교 MAE 0.162, Prophet(0.249) 대비 35% 감소.
-    * 기술스택: TensorFlow, GRU, Python
+    * 기술스택: Python, TensorFlow, Scikit-learn, Pandas, NumPy, Deep Learning, Machine Learning
 
 ## 📄 논문
 * Lim, C. *SCAL: A Station-Calibrated Asymmetric Loss for Extreme-Aware Spatiotemporal Wind Forecasting.* 세종대학교 석사학위논문 (2027.02 졸업 예정)

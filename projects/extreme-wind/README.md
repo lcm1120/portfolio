@@ -26,7 +26,7 @@
     * 시공간 Transformer 모델 설계
     * ERA5 재분석장과 기상청 관측 자료 전처리
     * 실험 설계, 통계 검정, 논문 작성
-* __기술스택__: PyTorch, Transformer, ConvLSTM, Python
+* __기술스택__: Python, PyTorch, Pandas, NumPy, Deep Learning
 <br>
 
 
